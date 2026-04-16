@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Write Off My Debt | Legally Write Off Up To 81% Of Your Debt</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#060D1F;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5%;background:rgba(6,13,31,0.95);position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,0.08)}
+.logo{font-size:1.4rem;font-weight:800}.logo span{color:#00C2FF}
+.nav-cta{background:#00C2FF;color:#060D1F;padding:10px 24px;border-radius:6px;text-decoration:none;font-weight:700;font-size:0.9rem}
+.hero{padding:80px 5% 60px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1200px;margin:0 auto}
+.hero-badge{display:inline-block;background:rgba(0,194,255,0.12);border:1px solid rgba(0,194,255,0.3);color:#00C2FF;padding:6px 16px;border-radius:20px;font-size:0.8rem;font-weight:600;margin-bottom:20px;text-transform:uppercase;letter-spacing:0.5px}
+h1{font-size:3.2rem;font-weight:900;line-height:1.1;margin-bottom:20px}
+h1 span{color:#00C2FF}
+.hero-sub{font-size:1.1rem;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:32px}
+.hero-cta{display:inline-block;background:#00C2FF;color:#060D1F;padding:18px 40px;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.1rem}
+.trust-row{display:flex;gap:24px;margin-top:24px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:8px;font-size:0.85rem;color:rgba(255,255,255,0.6)}
+.trust-dot{width:8px;height:8px;background:#00C2FF;border-radius:50%}
+.debt-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:36px}
+.debt-card h3{font-size:1rem;color:rgba(255,255,255,0.6);margin-bottom:24px;font-weight:500}
+.solution{padding:16px;border-radius:10px;margin-bottom:12px;border-left:4px solid #00C2FF}
+.solution.iva{background:rgba(0,194,255,0.08);border-color:#00C2FF}
+.solution.dro{background:rgba(100,255,150,0.06);border-color:#64FF96}
+.solution.dmp{background:rgba(255,180,0,0.06);border-color:#FFB400}
+.solution-name{font-weight:700;font-size:0.95rem}
+.solution-desc{font-size:0.82rem;color:rgba(255,255,255,0.55);margin-top:3px}
+.solution-pct{font-size:1.4rem;font-weight:900;float:right;margin-top:-28px}
+.solution.iva .solution-pct{color:#00C2FF}
+.solution.dro .solution-pct{color:#64FF96}
+.solution.dmp .solution-pct{color:#FFB400}
+.stats-strip{background:#00C2FF;padding:20px 5%;display:flex;justify-content:center;gap:60px;flex-wrap:wrap}
+.strip-item{text-align:center;color:#060D1F}
+.strip-num{font-size:1.8rem;font-weight:900}
+.strip-label{font-size:0.8rem;opacity:0.8}
+.section{padding:80px 5%;max-width:1200px;margin:0 auto}
+.section-label{color:#00C2FF;font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
+.section-title{font-size:2.4rem;font-weight:800;margin-bottom:16px}
+.section-sub{color:rgba(255,255,255,0.6);font-size:1rem;line-height:1.7;max-width:600px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
+.step{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:32px}
+.step-num{width:44px;height:44px;background:#00C2FF;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;color:#060D1F;margin-bottom:20px}
+.step h3{font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.step p{color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6}
+.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.tcard{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:28px}
+.stars{color:#00C2FF;font-size:1.1rem;margin-bottom:12px}
+.amount{display:inline-block;background:rgba(0,194,255,0.12);color:#00C2FF;padding:4px 12px;border-radius:20px;font-size:0.8rem;font-weight:700;margin-bottom:12px}
+.tcard p{color:rgba(255,255,255,0.75);font-size:0.9rem;line-height:1.6;margin-bottom:16px}
+.tname{font-weight:700;font-size:0.85rem}
+.tloc{color:rgba(255,255,255,0.4);font-size:0.8rem}
+.cta-section{background:rgba(0,194,255,0.06);border:1px solid rgba(0,194,255,0.2);border-radius:20px;padding:60px;text-align:center;margin:0 5% 80px}
+.cta-section h2{font-size:2.4rem;font-weight:800;margin-bottom:16px}
+.cta-section p{color:rgba(255,255,255,0.7);margin-bottom:32px}
+.cta-btn{display:inline-block;background:#00C2FF;color:#060D1F;padding:18px 48px;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.1rem}
+footer{border-top:1px solid rgba(255,255,255,0.08);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-logo{font-size:1.1rem;font-weight:800}.footer-logo span{color:#00C2FF}
+footer p{color:rgba(255,255,255,0.4);font-size:0.8rem}
+@media(max-width:768px){.hero{grid-template-columns:1fr;padding:40px 5%}h1{font-size:2.2rem}.steps,.testimonials{grid-template-columns:1fr}.stats-strip{gap:30px}.cta-section{padding:40px 24px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">WriteOff<span>MyDebt</span></div>
+  <a href="apply.html" class="nav-cta">Check My Options</a>
+</nav>
+
+<section style="max-width:1200px;margin:0 auto">
+  <div class="hero">
+    <div>
+      <div class="hero-badge">FCA Regulated Partners - Free Advice</div>
+      <h1>Write Off Up To <span>81% Of Your Debt</span> Legally</h1>
+      <p class="hero-sub">If you owe more than £5,000 and are struggling to keep up with payments, you may qualify to legally write off a large portion of your debt. Free, confidential check in 60 seconds.</p>
+      <a href="apply.html" class="hero-cta">Check What I Can Write Off</a>
+      <div class="trust-row">
+        <div class="trust-item"><div class="trust-dot"></div>FCA regulated advisers</div>
+        <div class="trust-item"><div class="trust-dot"></div>100% confidential</div>
+        <div class="trust-item"><div class="trust-dot"></div>No upfront fees</div>
+      </div>
+    </div>
+    <div class="debt-card">
+      <h3>Available debt solutions</h3>
+      <div class="solution iva">
+        <span class="solution-pct">81%</span>
+        <div class="solution-name">IVA - Individual Voluntary Arrangement</div>
+        <div class="solution-desc">Write off up to 81% of unsecured debt. Fixed monthly payments over 5 years.</div>
+      </div>
+      <div class="solution dro">
+        <span class="solution-pct">100%</span>
+        <div class="solution-name">DRO - Debt Relief Order</div>
+        <div class="solution-desc">Write off 100% of qualifying debts under £30,000. For those with low income.</div>
+      </div>
+      <div class="solution dmp">
+        <span class="solution-pct">0%</span>
+        <div class="solution-name">DMP - Debt Management Plan</div>
+        <div class="solution-desc">Freeze interest and make one affordable monthly payment. No write-off but stops the pressure.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="strip-item"><div class="strip-num">£3.2B</div><div class="strip-label">Debt written off for UK consumers</div></div>
+  <div class="strip-item"><div class="strip-num">142k</div><div class="strip-label">People helped last year</div></div>
+  <div class="strip-item"><div class="strip-num">81%</div><div class="strip-label">Average IVA write-off rate</div></div>
+  <div class="strip-item"><div class="strip-num">60s</div><div class="strip-label">To check your eligibility</div></div>
+</div>
+
+<div class="section">
+  <div class="section-label">How It Works</div>
+  <div class="section-title">Three Steps To Debt Freedom</div>
+  <p class="section-sub">Our FCA-regulated partners will find the best solution for your situation - completely free and with no obligation.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h3>Check Your Options</h3>
+      <p>Tell us about your debt and financial situation. Takes 60 seconds. Completely free and confidential.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h3>Get Expert Advice</h3>
+      <p>A qualified debt adviser will review your situation and recommend the best solution - IVA, DRO, or DMP.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h3>Become Debt Free</h3>
+      <p>Your adviser handles everything. You make one affordable monthly payment and watch your debt disappear.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="padding-top:0">
+  <div class="section-label">Real Stories</div>
+  <div class="section-title">People Just Like You</div>
+  <div class="testimonials">
+    <div class="tcard">
+      <div class="stars">★★★★★</div>
+      <div class="amount">£28,400 written off</div>
+      <p>"I was drowning in credit card and loan debt. Within 3 months of starting my IVA I felt like I could breathe again. My monthly payment dropped from £900 to £180."</p>
+      <div class="tname">Mark T.</div>
+      <div class="tloc">Manchester</div>
+    </div>
+    <div class="tcard">
+      <div class="stars">★★★★★</div>
+      <div class="amount">£14,200 written off</div>
+      <p>"I didn't think I'd qualify but I did. The whole process was handled for me. Now I'm debt free and actually saving money for the first time in years."</p>
+      <div class="tname">Claire B.</div>
+      <div class="tloc">Birmingham</div>
+    </div>
+    <div class="tcard">
+      <div class="stars">★★★★★</div>
+      <div class="amount">£41,000 written off</div>
+      <p>"I was sceptical at first but the adviser was honest, professional and non-judgmental. Best decision I ever made. Wish I'd done it sooner."</p>
+      <div class="tname">Steve H.</div>
+      <div class="tloc">Leeds</div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-section">
+  <h2>Find Out How Much You Could Write Off</h2>
+  <p>Free, confidential check. No obligation. FCA regulated advice. Takes 60 seconds.</p>
+  <a href="apply.html" class="cta-btn">Check My Debt Options Now</a>
+</div>
+
+<footer>
+  <div class="footer-logo">WriteOff<span>MyDebt</span>.co.uk</div>
+  <p>writeoffmydebt.co.uk | Free debt advice from FCA regulated partners</p>
+  <p style="color:rgba(255,255,255,0.3);font-size:0.75rem">This is a lead generation service. Debt solutions are provided by FCA regulated firms. Your home may be at risk if you do not keep up repayments on a secured debt.</p>
+</footer>
+</body>
+</html>
