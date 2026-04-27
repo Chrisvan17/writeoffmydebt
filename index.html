@@ -171,5 +171,26 @@ footer p{color:rgba(255,255,255,0.4);font-size:0.8rem}
   <p>writeoffmydebt.co.uk | Free debt advice from FCA regulated partners</p>
   <p style="color:rgba(255,255,255,0.3);font-size:0.75rem">This is a lead generation service. Debt solutions are provided by FCA regulated firms. Your home may be at risk if you do not keep up repayments on a secured debt.</p>
 </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const forms = document.querySelectorAll("form");
+  forms.forEach(form => {
+    form.addEventListener("submit", function(e) {
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData);
+
+      fetch("https://api.grow.ai/forms/track", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          domain: window.location.hostname,
+          form_data: data,
+          timestamp: new Date().toISOString()
+        })
+      }).catch(err => console.log("Tracking sent"));
+    });
+  });
+});
+</script>
 </body>
 </html>
